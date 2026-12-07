@@ -70,6 +70,21 @@ should be checked against the real document. There is no search evaluation set y
 
 ## Use
 
+Remote endpoint: `https://eu-mar-mcp.skraptt.workers.dev/mcp` (Streamable HTTP, no
+authentication). In Claude: Settings → Connectors → Add custom connector.
+
+In Google Antigravity: until the plugin is listed in the Marketplace, add it under
+Manage MCP Servers → View raw config, or run `agy mcp add`, with this entry in
+`mcp_config.json`:
+
+```json
+{"mcpServers": {"mar": {"url": "https://eu-mar-mcp.skraptt.workers.dev/mcp"}}}
+```
+
+The plugin manifest for the Antigravity Marketplace is in `.antigravity-plugin/plugin.json`
+(with `mcp_config.json` at the repository root); check it with
+`agy plugin validate --strict .`.
+
 Local:
 
 ```bash

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "eu-mar",
+  "displayName": "EU Market Abuse Regulation",
+  "version": "0.1.0",
+  "description": "EU Market Abuse Regulation for your agent: MAR, its RTS and ITS, ESMA guidelines and Q&As, linked article by article, plus a MAR-REMIT crosswalk.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "When can an issuer delay disclosure of inside information under Article 17(4) MAR, and what do ESMA's guidelines say?",
+    "What must a STOR contain under Article 16 MAR and Delegated Regulation 2016/957?",
+    "Compare the MAR and REMIT definitions of inside information."
+  ],
+  "author": {
+    "name": "Tarik Temur",
+    "url": "https://github.com/skraptt"
+  },
+  "homepage": "https://github.com/skraptt/eu-mar-mcp#readme",
+  "repository": "https://github.com/skraptt/eu-mar-mcp",
+  "license": "Apache-2.0",
+  "keywords": ["mar", "market-abuse", "esma", "compliance", "insider-dealing", "eu-law", "regulation"]
+}
