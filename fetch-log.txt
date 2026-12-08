@@ -1,6 +1,6 @@
 · 02014R0596: SPARQL → HTTP 200, 6 consolidated versions
 = MAR                        unchanged
-✓ MAR-2014                      559166 B  http://publications.europa.eu/resource/cellar/329793ac-f1f6-11e3-8cd4-01aa75ed71a1.0006.03/DOC_1
+= MAR-2014                   unchanged
 · 02024R2809: SPARQL → HTTP 200, 0 consolidated versions
 = LISTING-ACT                unchanged
 · 02014L0057: SPARQL → HTTP 200, 0 consolidated versions
@@ -9,25 +9,25 @@
 = DR-2016-522                unchanged
 · 02016R0908: SPARQL → HTTP 200, 1 consolidated versions
 · DR-2016-908: https://publications.europa.eu/resource/celex/02016R0908-20160610 → HTTP 404  214 B 
-· DR-2016-908: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0908-20160610 → HTTP 404 text/html; charset=UTF-8 84084 B 
+· DR-2016-908: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0908-20160610 → HTTP 202 text/html; charset=UTF-8 2035 B 
 = DR-2016-908                unchanged
 · 02016R0909: SPARQL → HTTP 200, 1 consolidated versions
 · DR-2016-909: https://publications.europa.eu/resource/celex/02016R0909-20160610 → HTTP 404  214 B 
-· DR-2016-909: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0909-20160610 → HTTP 404 text/html; charset=UTF-8 84084 B 
+· DR-2016-909: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0909-20160610 → HTTP 202 text/html; charset=UTF-8 2035 B 
 = DR-2016-909                unchanged
 · 02016R0957: SPARQL → HTTP 200, 1 consolidated versions
 · DR-2016-957: https://publications.europa.eu/resource/celex/02016R0957-20160617 → HTTP 404  214 B 
-· DR-2016-957: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0957-20160617 → HTTP 404 text/html; charset=UTF-8 84083 B 
+· DR-2016-957: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0957-20160617 → HTTP 202 text/html; charset=UTF-8 2035 B 
 = DR-2016-957                unchanged
 · 02016R0958: SPARQL → HTTP 200, 1 consolidated versions
 = DR-2016-958                unchanged
 · 02016R0960: SPARQL → HTTP 200, 1 consolidated versions
 · DR-2016-960: https://publications.europa.eu/resource/celex/02016R0960-20160617 → HTTP 404  214 B 
-· DR-2016-960: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0960-20160617 → HTTP 404 text/html; charset=UTF-8 84086 B 
+· DR-2016-960: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0960-20160617 → HTTP 202 text/html; charset=UTF-8 2035 B 
 = DR-2016-960                unchanged
 · 02016R1052: SPARQL → HTTP 200, 1 consolidated versions
 · DR-2016-1052: https://publications.europa.eu/resource/celex/02016R1052-20160630 → HTTP 404  214 B 
-· DR-2016-1052: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1052-20160630 → HTTP 404 text/html; charset=UTF-8 84084 B 
+· DR-2016-1052: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R1052-20160630 → HTTP 202 text/html; charset=UTF-8 2035 B 
 = DR-2016-1052               unchanged
 · 02016R0959: SPARQL → HTTP 200, 0 consolidated versions
 = ITS-2016-959               unchanged
@@ -42,6 +42,6 @@
 · 02015L2392: SPARQL → HTTP 200, 0 consolidated versions
 = DIR-2015-2392              unchanged
 = ESMA-QA                    unchanged
-= ESMA-GL-DELAY              unchanged
+✓ ESMA-GL-DELAY                 207409 B  https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-268544963-1718_MAR_Guidelines_on_delay_in_the_disclosure_of_inside_information.pdf
 = ESMA-GL-COMMODITY          unchanged
 = ESMA-GL-SOUNDINGS          unchanged

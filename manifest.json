@@ -168,16 +168,16 @@
   },
   "ESMA-GL-DELAY": {
     "id": "ESMA-GL-DELAY",
-    "title": "ESMA MAR Guidelines – Delay in the disclosure of inside information",
-    "short": "ESMA delay guidelines",
+    "title": "ESMA MAR Guidelines on delay in the disclosure of inside information, as revised in October 2026 (Annex I to Final Report ESMA74-268544963-1718)",
+    "short": "ESMA delay guidelines (2026)",
     "layer": "guidance",
     "file": "raw/ESMA-GL-DELAY.pdf",
-    "url": "https://www.esma.europa.eu/sites/default/files/2026-10/ESMA74-268544963-1718_Final_report_-_MAR_Guidelines_on_delay_in_the_disclosure_of_inside_information.pdf",
-    "sourceUrl": "https://www.esma.europa.eu/sites/default/files/2026-10/ESMA74-268544963-1718_Final_report_-_MAR_Guidelines_on_delay_in_the_disclosure_of_inside_information.pdf",
+    "url": "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-268544963-1718_MAR_Guidelines_on_delay_in_the_disclosure_of_inside_information.pdf",
+    "sourceUrl": "https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-268544963-1718_MAR_Guidelines_on_delay_in_the_disclosure_of_inside_information.pdf",
     "contentType": "application/pdf",
-    "bytes": 550896,
-    "sha256": "4a548a5a8bf09ff39f09b0c51a785fc7fe416c910f2172c5fa74fb98bcac6254",
-    "fetchedAt": "2026-11-10T18:38:41.008Z"
+    "bytes": 207409,
+    "sha256": "ec2bfadf1cfbf4853c3104a0da1d01d68b9131801f0c8471f794672be53ef8e6",
+    "fetchedAt": "2026-12-08T17:00:53.687Z"
   },
   "ESMA-GL-SOUNDINGS": {
     "id": "ESMA-GL-SOUNDINGS",
